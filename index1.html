@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Andini Laora Rensyah</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f5ff;
+    color: #332447;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #0000000c;
+}
+
+.logo {
+    color: #7950b5;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514263;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* HERO */
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #6e43a5, #b58ae5);
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.profile {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: white;
+    color: #7950b5;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #7950b5;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #7950b510;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h2 {
+    color: #7950b5;
+    margin-bottom: 18px;
+}
+
+.card p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.card ul {
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.highlight {
+    color: #7950b5;
+    font-weight: bold;
+}
+
+/* PROFILE GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.info {
+    background: #f4edff;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.info small {
+    color: #806b99;
+}
+
+.info h3 {
+    color: #68429c;
+    margin-top: 5px;
+    font-size: 17px;
+}
+
+/* SKILLS */
+.skill {
+    margin-bottom: 18px;
+}
+
+.skill-name {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.skill-bar {
+    background: #eee5f9;
+    height: 10px;
+    border-radius: 20px;
+}
+
+.skill-level {
+    background: linear-gradient(90deg, #7950b5, #c19ae9);
+    height: 10px;
+    border-radius: 20px;
+    width: 85%;
+}
+
+/* FOOTER */
+footer {
+    background: #53347d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 1.8;
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Andini's Profile</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">Profil</a>
+        <a href="#education">Pendidikan</a>
+        <a href="#skills">Keahlian</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <!-- Ganti foto.jpg dengan foto pribadi -->
+        <img src="pto.jpeg" class="profile"
+        alt="Foto Andini Laora Rensyah">
+
+        <h1>Andini Laora Rensyah</h1>
+
+        <p>Mahasiswa Sistem Informasi</p>
+
+        <p>Universitas Muhammadiyah Bengkulu</p>
+
+        <a href="#about" class="btn">Kenali Saya</a>
+
+    </div>
+</section>
+
+<div class="container">
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title">Tentang Saya</h2>
+
+        <div class="card">
+            <h2>Halo, Saya Andini!</h2>
+
+            <p>
+                Perkenalkan, nama saya
+                <span class="highlight">
+                Andini Laora Rensyah</span>.
+                Saya merupakan mahasiswa semester 1
+                Program Studi Sistem Informasi di
+                Universitas Muhammadiyah Bengkulu.
+            </p>
+
+            <p>
+                Saya memiliki semangat untuk terus
+                belajar, mengembangkan kemampuan,
+                menambah pengalaman, dan memperluas
+                wawasan khususnya dalam bidang
+                teknologi informasi.
+            </p>
+        </div>
+    </section>
+
+    <!-- PERSONAL DATA -->
+    <section>
+        <h2 class="section-title">Identitas Diri</h2>
+
+        <div class="card">
+            <div class="grid">
+
+                <div class="info">
+                    <small>Nama Lengkap</small>
+                    <h3>Andini Laora Rensyah</h3>
+                </div>
+
+                <div class="info">
+                    <small>Status</small>
+                    <h3>Mahasiswa</h3>
+                </div>
+
+                <div class="info">
+                    <small>Universitas</small>
+                    <h3>UMB</h3>
+                </div>
+
+                <div class="info">
+                    <small>Program Studi</small>
+                    <h3>Sistem Informasi</h3>
+                </div>
+
+                <div class="info">
+                    <small>Semester</small>
+                    <h3>Semester 1</h3>
+                </div>
+
+                <div class="info">
+                    <small>Asal Sekolah</small>
+                    <h3>MAN BS</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2 class="section-title">Riwayat Pendidikan</h2>
+
+        <div class="card">
+            <ul>
+                <li>
+                    <b>MAN BS</b><br>
+                    Pendidikan Menengah Atas
+                </li>
+
+                <li>
+                    <b>Universitas Muhammadiyah Bengkulu</b><br>
+                    Program Studi Sistem Informasi<br>
+                    Semester 1 - Sedang Berjalan
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2 class="section-title">Keahlian & Kemampuan</h2>
+
+        <div class="card">
+
+            <div class="skill">
+                <div class="skill-name">
+                    Komunikasi
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    Kerja Sama Tim
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    Microsoft Office
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    Kemampuan Belajar
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level"></div>
+                </div>
+            </div>
+
+            <p>
+                *Bagian kemampuan dapat disesuaikan
+                dengan kemampuan sebenarnya.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- MOTIVATION -->
+    <section>
+        <h2 class="section-title">Motivasi Hidup</h2>
+
+        <div class="card">
+            <p style="text-align:center; font-style:italic;">
+                "Jangan pernah berhenti belajar,
+                karena setiap langkah kecil hari ini
+                adalah awal dari kesuksesan di masa depan."
+            </p>
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Andini Laora Rensyah</h3>
+    <p>Mahasiswa Sistem Informasi</p>
+    <p>Universitas Muhammadiyah Bengkulu</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
